@@ -119,7 +119,7 @@ window.translations = {
         "nav-about": "Về Chúng Tôi",
         "nav-brands": "Thương Hiệu",
         "nav-contact": "Liên Hệ Ngay",
-        "hero-slogan": "Khỏe Bên Trong. Đẹp Bên Ngoài.",
+        "hero-slogan": "Sức khỏe nội tại. Vẻ đẹp đích thực.",
         "hero-title-1": "Công Nghệ",
         "hero-title-2": "Sức Khỏe",
         "hero-title-3": "Tiên Tiến",
