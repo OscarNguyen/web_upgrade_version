@@ -81,13 +81,13 @@
             <div class="grid md:grid-cols-2 gap-12 items-center">
                 <div class="order-2 md:order-1 reveal">
                     <span class="text-brand-gold font-bold tracking-widest text-xs uppercase mb-2 block">Hyzen Global</span>
-                    <h1 class="text-4xl md:text-6xl font-bold text-brand-navy mb-6">Backgeum Cheon-Soo</h1>
-                    <h2 class="text-xl md:text-2xl text-gray-600 mb-6 serif italic">Premium Sleep System</h2>
-                    <p class="text-gray-600 leading-relaxed mb-6">
-                        A premium sleep system that combines elegant craftsmanship with restorative comfort. Designed for serene, high-quality rest with benefits that support deeper sleep, comfort, and wellness.
+                    <h1 class="text-4xl md:text-6xl font-bold text-brand-navy mb-6" data-i18n="backgeum-name">Backgeum Cheon-Soo</h1>
+                    <h2 class="text-xl md:text-2xl text-gray-600 mb-6 serif italic" data-i18n="backgeum-detail-tagline">Premium Sleep System</h2>
+                    <p class="text-gray-600 leading-relaxed mb-6" data-i18n="backgeum-detail-intro">
+                        A premium sleep system that combines elegant craftsmanship with restorative comfort. Part of Hyzen’s Heat Mat and Health & Beauty range, it is designed for serene, high-quality rest with benefits that support deeper sleep, comfort, and wellness. Contact us for current pricing, availability, and size options.
                     </p>
                     <div class="mb-8">
-                        <p class="font-bold text-brand-navy mb-3">Size: <span id="selected-size" class="font-normal">Single</span></p>
+                        <p class="font-bold text-brand-navy mb-3"><span data-i18n="size-label">Size:</span> <span id="selected-size" class="font-normal">Single</span></p>
                         <div class="flex gap-3 flex-wrap">
                             <button type="button" onclick="selectSize('Single', this)" class="size-option px-6 py-3 rounded-lg border-2 border-gray-900 bg-white text-gray-800 font-medium transition-colors" data-size="Single">Single</button>
                             <button type="button" onclick="selectSize('Queen', this)" class="size-option px-6 py-3 rounded-lg border border-gray-200 bg-white text-gray-600 font-medium transition-colors hover:border-gray-300" data-size="Queen">Queen</button>
@@ -102,54 +102,85 @@
             </div>
         </section>
 
+        <section class="container mx-auto px-6 mb-20 reveal">
+            <div class="rounded-3xl overflow-hidden shadow-2xl border border-gray-100 bg-brand-cream flex items-center justify-center">
+                <img src="../assets/backgeum-cheon-soo-promo.png" class="w-full h-auto object-contain" alt="Backgeum Cheon-Soo – Advanced Thermal Science for Better Sleep">
+            </div>
+        </section>
+
+        <section class="container mx-auto px-6 mb-20">
+            <div class="max-w-3xl mx-auto reveal">
+                <h3 class="text-2xl font-bold mb-6 text-brand-navy" data-i18n="description-title">Description</h3>
+                <p class="text-gray-600 leading-relaxed mb-4" data-i18n="backgeum-description-p">
+                    The Backgeum Cheon-Soo is an authorized Hyzen product available through Links Beauty & Health Center. This premium sleep system is offered in three sizes—Single, Queen, and King—and may be available as a recurring or deferred purchase depending on current programs. Frame is sold separately.
+                </p>
+            </div>
+        </section>
+
         <section class="bg-white py-20 mb-20">
             <div class="container mx-auto px-6">
-                <h3 class="text-2xl font-bold mb-12 text-center text-brand-navy">Key Benefits</h3>
+                <h3 class="text-2xl font-bold mb-12 text-center text-brand-navy" data-i18n="key-benefits-title">Key Benefits</h3>
                 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-5xl mx-auto">
                     <div class="flex items-start p-6 bg-white rounded-2xl border border-gray-100 shadow-sm reveal">
                         <span class="flex-shrink-0 w-10 h-10 rounded-full bg-brand-gold/20 text-brand-gold flex items-center justify-center font-bold text-sm mr-4">1</span>
                         <div>
-                            <h4 class="font-bold text-brand-navy mb-1">Helps relieve insomnia</h4>
-                            <p class="text-gray-500 text-sm">Supports more restful, uninterrupted sleep for a refreshed morning.</p>
+                            <h4 class="font-bold text-brand-navy mb-1" data-i18n="backgeum-benefit-1">Helps relieve insomnia</h4>
+                            <p class="text-gray-500 text-sm" data-i18n="backgeum-benefit-1-desc">Supports more restful, uninterrupted sleep for a refreshed morning.</p>
                         </div>
                     </div>
                     <div class="flex items-start p-6 bg-white rounded-2xl border border-gray-100 shadow-sm reveal">
                         <span class="flex-shrink-0 w-10 h-10 rounded-full bg-brand-gold/20 text-brand-gold flex items-center justify-center font-bold text-sm mr-4">2</span>
                         <div>
-                            <h4 class="font-bold text-brand-navy mb-1">Alleviates pain</h4>
-                            <p class="text-gray-500 text-sm">Designed to help ease bodily tension and discomfort for greater comfort during rest.</p>
+                            <h4 class="font-bold text-brand-navy mb-1" data-i18n="backgeum-benefit-2">Alleviates pain</h4>
+                            <p class="text-gray-500 text-sm" data-i18n="backgeum-benefit-2-desc">Designed to help ease bodily tension and discomfort for greater comfort during rest.</p>
                         </div>
                     </div>
                     <div class="flex items-start p-6 bg-white rounded-2xl border border-gray-100 shadow-sm reveal">
                         <span class="flex-shrink-0 w-10 h-10 rounded-full bg-brand-gold/20 text-brand-gold flex items-center justify-center font-bold text-sm mr-4">3</span>
                         <div>
-                            <h4 class="font-bold text-brand-navy mb-1">Strengthens the immune system</h4>
-                            <p class="text-gray-500 text-sm">Supports overall wellness and natural defense through quality rest.</p>
+                            <h4 class="font-bold text-brand-navy mb-1" data-i18n="backgeum-benefit-3">Strengthens the immune system</h4>
+                            <p class="text-gray-500 text-sm" data-i18n="backgeum-benefit-3-desc">Supports overall wellness and natural defense through quality rest.</p>
                         </div>
                     </div>
                     <div class="flex items-start p-6 bg-white rounded-2xl border border-gray-100 shadow-sm reveal">
                         <span class="flex-shrink-0 w-10 h-10 rounded-full bg-brand-gold/20 text-brand-gold flex items-center justify-center font-bold text-sm mr-4">4</span>
                         <div>
-                            <h4 class="font-bold text-brand-navy mb-1">Thermal and Potential Effects</h4>
-                            <p class="text-gray-500 text-sm">Incorporates thermal and potential-energy principles to enhance the sleep experience.</p>
+                            <h4 class="font-bold text-brand-navy mb-1" data-i18n="backgeum-benefit-4">Thermal and Potential Effects</h4>
+                            <p class="text-gray-500 text-sm" data-i18n="backgeum-benefit-4-desc">Incorporates thermal and potential-energy principles to enhance the sleep experience.</p>
                         </div>
                     </div>
                     <div class="flex items-start p-6 bg-white rounded-2xl border border-gray-100 shadow-sm reveal md:col-span-2">
                         <span class="flex-shrink-0 w-10 h-10 rounded-full bg-brand-gold/20 text-brand-gold flex items-center justify-center font-bold text-sm mr-4">5</span>
                         <div>
-                            <h4 class="font-bold text-brand-navy mb-1">Frame not included*</h4>
-                            <p class="text-gray-500 text-sm">Sleep system only; bed frame is sold separately.</p>
+                            <h4 class="font-bold text-brand-navy mb-1" data-i18n="backgeum-benefit-5">Frame not included*</h4>
+                            <p class="text-gray-500 text-sm" data-i18n="backgeum-benefit-5-desc">Sleep system only; bed frame is sold separately.</p>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
+        <section class="container mx-auto px-6 mb-20">
+            <div class="grid md:grid-cols-2 gap-8 items-center">
+                <div class="reveal bg-brand-cream rounded-3xl p-8 flex items-center justify-center min-h-[320px] overflow-hidden">
+                    <img src="../assets/backgeum-cheon-soo-heat.png" class="w-full h-full object-contain rounded-2xl" alt="Backgeum Cheon-Soo – Air Convection Heating System">
+                </div>
+                <div class="reveal">
+                    <h3 class="text-2xl font-bold mb-6 text-brand-navy" data-i18n="backgeum-why-title">Why Backgeum Cheon-Soo?</h3>
+                    <p class="text-gray-600 leading-relaxed mb-6" data-i18n="backgeum-why-p">
+                        Designed for those who value both aesthetics and restorative sleep, the Backgeum Cheon-Soo brings Hyzen’s premium heat-mat and wellness technology into your bedroom. Choose Single, Queen, or King to fit your space, and experience a sleep system that supports deeper rest, comfort, and long-term wellness.
+                    </p>
+                    <a href="../index.html#contact" class="bg-brand-gold text-white px-8 py-4 rounded-full font-bold hover:bg-brand-navy transition-colors inline-block" data-i18n="btn-inquire-product">Request Pricing</a>
+                </div>
+            </div>
+        </section>
+
         <section class="bg-brand-navy text-white py-20">
             <div class="container mx-auto px-6 text-center">
-                <h3 class="text-3xl font-bold mb-4">Backgeum Cheon-Soo</h3>
-                <p class="text-gray-400 max-w-2xl mx-auto mb-10">Helps relieve insomnia, alleviates pain, strengthens the immune system, with thermal and potential effects. Available in Single, Queen, and King. Frame not included.*</p>
+                <h3 class="text-3xl font-bold mb-4" data-i18n="backgeum-name">Backgeum Cheon-Soo</h3>
+                <p class="text-gray-400 max-w-2xl mx-auto mb-6" data-i18n="backgeum-cta-summary">Helps relieve insomnia, alleviates pain, strengthens the immune system, with thermal and potential effects. Available in Single, Queen, and King. Frame not included.* Recurring or deferred payment options may be available; inquire for details.</p>
                 <a href="../index.html#contact" class="bg-brand-gold text-brand-navy px-8 py-4 rounded-full font-bold hover:bg-white transition-colors inline-block" data-i18n="btn-inquire-product">Request Pricing</a>
+                <p class="text-gray-500 text-xs mt-6"><a href="https://hyzenusa.com/products/backgeum-cheon-soo" target="_blank" rel="noopener noreferrer" class="hover:text-brand-gold underline">View on Hyzen USA →</a></p>
             </div>
         </section>
     </main>

@@ -4,7 +4,7 @@
 (function () {
     'use strict';
 
-    let currentLang = 'en';
+    let currentLang = localStorage.getItem('links-lang') || 'en';
     let isMobileMenuOpen = false;
 
     function showStatusMessage(msg) {
@@ -17,26 +17,35 @@
         }, 3000);
     }
 
-    function setLanguage(lang) {
+    function setLanguage(lang, silent) {
+        if (lang !== 'en' && lang !== 'vn' && lang !== 'kr') return;
         currentLang = lang;
+        localStorage.setItem('links-lang', lang);
         var btns = document.querySelectorAll('.lang-btn');
         btns.forEach(function (btn) {
             btn.classList.remove('active');
             if (btn.textContent.trim().toLowerCase() === lang) btn.classList.add('active');
         });
-        gsap.to('body', {
-            opacity: 0.5,
-            duration: 0.2,
-            onComplete: function () {
-                document.querySelectorAll('[data-i18n]').forEach(function (el) {
-                    var key = el.getAttribute('data-i18n');
-                    if (window.translations && window.translations[lang] && window.translations[lang][key]) {
-                        el.textContent = window.translations[lang][key];
-                    }
-                });
-                gsap.to('body', { opacity: 1, duration: 0.3 });
-            }
-        });
+        function applyText() {
+            document.querySelectorAll('[data-i18n]').forEach(function (el) {
+                var key = el.getAttribute('data-i18n');
+                if (window.translations && window.translations[lang] && window.translations[lang][key]) {
+                    el.textContent = window.translations[lang][key];
+                }
+            });
+        }
+        if (silent) {
+            applyText();
+        } else {
+            gsap.to('body', {
+                opacity: 0.5,
+                duration: 0.2,
+                onComplete: function () {
+                    applyText();
+                    gsap.to('body', { opacity: 1, duration: 0.3 });
+                }
+            });
+        }
     }
 
     function toggleMobileMenu() {
@@ -94,11 +103,13 @@
         }
         var revealEls = document.querySelectorAll('.reveal');
         [].forEach.call(revealEls, function (elem) {
+            var delay = parseFloat(elem.getAttribute('data-delay')) || 0;
             gsap.to(elem, {
                 scrollTrigger: { trigger: elem, start: 'top 85%', toggleActions: 'play none none none' },
                 opacity: 1,
                 y: 0,
-                duration: 1,
+                duration: 0.8,
+                delay: delay,
                 ease: 'power2.out'
             });
         });
@@ -110,9 +121,17 @@
     window.scrollToBrand = scrollToBrand;
     window.navigateTo = navigateTo;
 
-    if (document.readyState === 'loading') {
-        document.addEventListener('DOMContentLoaded', initAnimations);
-    } else {
+    function initPage() {
+        var savedLang = localStorage.getItem('links-lang');
+        if (savedLang && savedLang !== 'en') {
+            currentLang = savedLang;
+            setLanguage(savedLang, true);
+        }
         initAnimations();
+    }
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initPage);
+    } else {
+        initPage();
     }
 })();
